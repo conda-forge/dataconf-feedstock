@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: dataconf
-  version: "4.0.0"
+  version: "4.0.1"
   python_min: 3.10
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/dataconf-${{ version }}.tar.gz
-  sha256: ee2acd189df228b8e36cd87d7e791740ac1bc6ba9402844fb9695436d6a229a8
+  sha256: cef2f7960eb861eebefbbba9f229b315ffaa8cbecf4fcb36a1276ef983041eaa
 
 build:
   number: 0
